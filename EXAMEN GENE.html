@@ -1,0 +1,265 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2113.65">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+    span.s1 {font: 12.0px 'Lucida Grande'}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!doctype html&gt;</p>
+<p class="p1">&lt;html lang="es"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta charset="utf-8" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;title&gt;Examen Genética (100 preguntas) - con explicaciones&lt;/title&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta name="viewport" content="width=device-width,initial-scale=1" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>body { font-family: Arial, sans-serif; max-width:1000px; margin:20px auto; padding:16px; background:#f3f6f9; color:#222; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.card { background:white; padding:18px; border-radius:10px; box-shadow:0 6px 18px rgba(0,0,0,0.06); margin-bottom:16px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>h1{margin:0 0 12px 0}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.options button { display:block; width:100%; text-align:left; padding:10px; margin:8px 0; border-radius:8px; border:1px solid #ddd; background:#fff; cursor:pointer; transition:transform .06s; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.options button:hover{ transform:translateY(-1px); }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.options button:disabled { opacity:0.6; cursor:default; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.feedback { margin-top:12px; font-weight:700; min-height:36px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.exp { margin-top:8px; font-weight:500; color:#333; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.correct { color: #0b7a3e; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.incorrect { color: #b02a37; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.nav { display:flex; justify-content:space-between; gap:12px; margin-top:12px; align-items:center; flex-wrap:wrap; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.counters { display:flex; gap:12px; align-items:center; margin-top:10px; flex-wrap:wrap; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.counter { padding:8px 12px; border-radius:8px; background:#eef3ff; font-weight:700; color:#072a6b; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.meta { font-size:0.95rem; color:#555; margin-bottom:8px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.progress { font-size:0.95rem; color:#333; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.nextBtn { background:#0b6bd6; color:white; padding:10px 16px; border-radius:8px; border:none; cursor:pointer; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.nextBtn:disabled { opacity:0.6; cursor:default; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>footer { margin-top:18px; font-size:0.9rem; color:#666; text-align:center; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.small { font-size:0.9rem; color:#666; margin-top:6px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>pre { white-space:pre-wrap; word-break:break-word; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h1&gt;Examen de Genética — 100 preguntas&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="meta"&gt;Basado en las primeras 33 páginas del documento proporcionado (preguntas con explicación inmediata).&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="progress"&gt;Pregunta &lt;span id="qIndex"&gt;1&lt;/span&gt; / 100&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div id="questionBox" class="card" style="margin-top:12px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div id="pregunta" style="font-weight:700; font-size:1.05rem;"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="options" id="opciones"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="feedback" id="feedback"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="exp" id="explicacion"&gt;&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="nav"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="counters"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="counter"&gt;Correctas: &lt;span id="correctCount"&gt;0&lt;/span&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="counter"&gt;Incorrectas: &lt;span id="incorrectCount"&gt;0&lt;/span&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="small"&gt;Selecciona una opción para ver la retroalimentación.&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;button id="nextBtn" class="nextBtn" disabled&gt;Siguiente&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="small"&gt;Al final del examen se mostrará el total de respuestas correctas e incorrectas.&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;footer class="card"&gt;Fuente: primeras 33 páginas del archivo proporcionado.&lt;/footer&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;script&gt;</p>
+<p class="p1">/*</p>
+<p class="p1"><span class="Apple-converted-space">  </span>Examen: 100 preguntas con explicaciones.</p>
+<p class="p1"><span class="Apple-converted-space">  </span>Cada pregunta: { q, options, correct, exp }</p>
+<p class="p1">*/</p>
+<p class="p2"><br></p>
+<p class="p1">const preguntas = [</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "1) ¿Qué contiene la cromatina en el núcleo celular?", options: ["Sólo ADN", "ADN, ARN y proteínas", "Sólo proteínas", "Lípidos y ARN"], correct: 1, exp: "La cromatina está compuesta por ADN, ARN y proteínas (principalmente histonas); se organiza en eucromatina y heterocromatina." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "2) ¿Cuál es el número normal de cromosomas en una célula humana somática?", options: ["23", "46", "69", "92"], correct: 1, exp: "Las células somáticas humanas son diploides con 46 cromosomas, organizados en 23 pares." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "3) ¿Qué tipo de cromatina es transcripcionalmente activa?", options: ["Heterocromatina", "Eucromatina", "Telomerasa", "Centromérica"], correct: 1, exp: "La eucromatina es más laxa y accesible para la maquinaria de transcripción, por eso es activa." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "4) ¿Qué término designa la posición de un gen en el cromosoma?", options: ["Alelo", "Locus", "Genoma", "Fenotipo"], correct: 1, exp: "Locus es la posición física de un gen en un cromosoma; alelo es una variante del gen." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "5) ¿Cuál ley de Mendel establece la segregación de alelos?", options: ["Primera ley (uniformidad)", "Segunda ley (segregación)", "Tercera ley", "Ley de Hardy-Weinberg"], correct: 1, exp: "La ley de segregación (a menudo llamada segunda) indica que las dos copias del gen se separan durante la formación de gametos." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "6) En herencia autosómica dominante, ¿cuál es el riesgo de transmisión si un progenitor es heterocigoto?", options: ["25%", "50%", "75%", "100%"], correct: 1, exp: "Si uno de los padres es heterocigoto dominante y el otro no tiene la mutación, cada hijo tiene 50% de probabilidad de heredar el alelo." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "7) ¿Qué técnica compara todo el genoma con otro para detectar deleciones/duplicaciones con alta resolución?", options: ["Cariotipo de bandas G", "FISH locus específico", "aCGH (microarreglos)", "PCR sensible a metilación"], correct: 2, exp: "aCGH detecta ganancias y pérdidas de material genómico con resolución mucho mayor que el cariotipo." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "8) ¿Qué condición es causada por trisomía del cromosoma 21?", options: ["Síndrome de Edwards", "Síndrome de Down", "Síndrome de Turner", "Síndrome de Patau"], correct: 1, exp: "Trisomía 21 produce el Síndrome de Down, con rasgos faciales característicos y retraso del desarrollo." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "9) ¿Cómo se denomina cuando hay líneas celulares diferentes en un mismo individuo provenientes del mismo cigoto?", options: ["Quimera", "Mosaico", "Euploidía", "Aneuploidía"], correct: 1, exp: "Un mosaico surge por mutaciones o errores en mitosis temprana del mismo cigoto, generando poblaciones celulares distintas." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "10) ¿Qué describe mejor 'penetrancia'?", options: ["Grado de severidad de la enfermedad", "Probabilidad de que un genotipo se exprese como fenotipo", "Número de copias del gen", "Localización cromosómica"], correct: 1, exp: "La penetrancia indica la proporción de individuos que muestran el fenotipo esperado cuando poseen el genotipo causal." },</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "11) ¿Cuál es el diagnóstico de confirmación estándar para fibrosis quística (FQ)?", options: ["Secuenciación CFTR", "Cloruros en sudor &gt;60 mmol/L", "HPLC", "Ecocardiograma"], correct: 1, exp: "La prueba de sudor (cloruros) con valores elevados es el estándar clásico para confirmar FQ; la genética confirma la mutación." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "12) ¿Qué síndrome se asocia a deleción 5p y llanto tipo 'maullido'?", options: ["Wolf-Hirschhorn", "Cri-du-chat", "22q11", "Williams"], correct: 1, exp: "Cri-du-chat (deleción 5p) se caracteriza por llanto agudo semejante al maullido y retraso del desarrollo." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "13) ¿Qué anomalía cromosómica es 45,X?", options: ["Klinefelter", "Turner", "Down", "Patau"], correct: 1, exp: "Turner es 45,X; presenta estatura baja, hipogonadismo y otros rasgos clínicos." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "14) ¿Qué técnica usa sondas fluorescentes para detectar loci específicos?", options: ["aCGH", "FISH", "MLPA", "Southern blot"], correct: 1, exp: "FISH emplea sondas marcadas con fluorescencia para localizar secuencias concretas en cromosomas." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "15) ¿Cuál de las siguientes es característica de herencia ligada a X recesiva?", options: ["Transmisión varón<span class="s1">→</span>varón", "Padre transmite a sus hijas", "Mujeres nunca portadoras", "Todos los hijos afectados"], correct: 1, exp: "En herencia ligada a X recesiva el padre afectado transmite el alelo a todas sus hijas (portadoras) pero no a hijos varones." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "16) ¿Qué enfermedad se relaciona con mutaciones en FBN1?", options: ["Acondroplasia", "Marfan", "Osteogénesis imperfecta", "Neurofibromatosis"], correct: 1, exp: "Marfan se asocia a mutaciones en FBN1 (fibrilina-1), causando afectación esquelética, ocular y cardiovascular." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "17) ¿Cuál es el signo clásico de distrofia muscular de Duchenne?", options: ["Signo de Romberg", "Signo de Gowers", "Babinski positivo", "Mano en tridente"], correct: 1, exp: "El signo de Gowers (usar manos para levantarse) es típico en Duchenne por debilidad proximal de miembros inferiores." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "18) ¿Qué es 'anticipación' en genética?", options: ["Heredabilidad que aumenta con la edad", "Aparición más temprana y severa en generaciones sucesivas", "Incremento de la penetrancia", "Pleiotropía"], correct: 1, exp: "Anticipación ocurre cuando la expansión de repeticiones aumenta en generaciones, produciendo inicio más temprano o mayor severidad." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "19) ¿Qué defecto molecular suele causar la anemia falciforme?", options: ["Deleción exón 7", "Cambio Glu<span class="s1">→</span>Val en HBB", "Mutación en CFTR ΔF508", "Duplicación 21q22"], correct: 1, exp: "La anemia falciforme se debe a una sustitución puntual (Glu<span class="s1">→</span>Val) en la cadena β-globina (HBB), formando hemoglobina S." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "20) ¿Cuál examen es útil para detectar microdeleciones muy pequeñas en el genoma?", options: ["Cariotipo clásico", "aCGH", "Radiografía", "Cultivo bacteriano"], correct: 1, exp: "aCGH detecta microdeleciones y microduplicaciones que no se ven en el cariotipo convencional." },</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "21) ¿Qué síndrome muestra la tríada: velo, cardiopatía y facies típica (22q11)?", options: ["Williams", "Wolf-Hirschhorn", "22q11 (velo-cardio-facial)", "Cri-du-chat"], correct: 2, exp: "22q11 puede presentar anomalías palatinas (velo), cardiopatías y rasgos faciales característicos." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "22) ¿Qué gen es responsable comúnmente de la fibrosis quística?", options: ["SMN1", "CFTR", "HBB", "LDLR"], correct: 1, exp: "CFTR es el gen afectado en fibrosis quística; muchas mutaciones llevan a pérdida de función del canal de Cloro." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "23) ¿Qué significa 'heterogeneidad de locus'?", options: ["Un gen, varias mutaciones", "Diferentes genes causan la misma enfermedad", "Dos alelos idénticos", "Sólo una mutación por locus"], correct: 1, exp: "Heterogeneidad de locus ocurre cuando mutaciones en genes distintos producen un fenotipo clínico similar." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "24) ¿Qué enfermedad se asocia a aumento de repetidos CGG en FMR1?", options: ["Ataxia de Friedreich", "X frágil", "Huntington", "Distrofia muscular"], correct: 1, exp: "Expansión CGG en FMR1 causa síndrome X frágil, principal causa hereditaria de discapacidad intelectual." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "25) ¿Qué prueba se usa para detectar metilación anormal en regiones imprintadas?", options: ["aCGH", "PCR sensible a metilación", "FISH", "Electroforesis"], correct: 1, exp: "La PCR con corte por metilación o técnicas específicas detectan patrones de metilación anormales en imprinting." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "26) ¿Cuál es la causa genética más frecuente de discapacidad intelectual heredable según el texto?", options: ["Down", "X frágil", "Smith-Magenis", "Prader-Willi"], correct: 1, exp: "El síndrome X frágil es una causa común de discapacidad intelectual hereditaria relacionada con expansión en FMR1." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "27) ¿Qué es un isocromosoma?", options: ["Fusión de dos centrómeros", "Cromosoma en espejo formado por separación del centrómero", "Translocación recíproca", "Anillo cromosómico"], correct: 1, exp: "Un isocromosoma tiene brazos idénticos (p.p. duplicación de un brazo y pérdida del otro) por división anormal del centrómero." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "28) ¿Qué síndrome está causado por deleción en 7q11.23 con personalidad muy sociable?", options: ["Williams", "Wolf-Hirschhorn", "Cri-du-chat", "Beckwith-Wiedemann"], correct: 0, exp: "Williams está asociado a deleción 7q11.23 y rasgos sociales muy amigables y perfil cognitivo distintivo." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "29) ¿Qué significa 'penetrancia incompleta'?", options: ["La enfermedad siempre se expresa", "La enfermedad no siempre se manifiesta en portadores del alelo", "Mutación no heredable", "Presencia de mosaico"], correct: 1, exp: "Con penetrancia incompleta, algunos individuos con el gen mutado no muestran el fenotipo asociado." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "30) ¿Cuál técnica detecta deleciones/duplicaciones en DMD (Duchenne)?", options: ["MLPA o aCGH", "HPLC", "Prueba de sudor", "Electroforesis"], correct: 0, exp: "MLPA (o aCGH) detecta deleciones/duplicaciones en el gen DMD; son causas comunes de Duchenne/Becker." },</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "31) ¿Cuál es la etiología típica del síndrome de Edwards?", options: ["Trisomía 21", "Trisomía 18", "Monosomía X", "Trisomía 13"], correct: 1, exp: "Síndrome de Edwards es causado por trisomía 18, con múltiples malformaciones y pronóstico reservado." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "32) ¿Qué edad materna es factor de riesgo para aneuploidías como trisomías?", options: ["&lt;20 años", "&gt;35 años", "20-25 años", "No tiene relación"], correct: 1, exp: "Edad materna avanzada (&gt;35) incrementa el riesgo de no disyunción meiótica y aneuploidías." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "33) ¿Qué término describe a una persona con dos alelos iguales?", options: ["Heterocigoto", "Homocigoto", "Hemocigoto", "Hemicigoto"], correct: 1, exp: "Homocigoto tiene dos alelos idénticos para un locus; heterocigoto tiene alelos distintos." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "34) ¿Cuál es la presentación típica de la atrofia muscular espinal (SMN1) tipo 1?", options: ["Incapacidad para caminar a los 15 años", "Hipotonía grave y falla respiratoria infantil", "Anemia crónica", "Hipercolesterolemia"], correct: 1, exp: "SMA tipo 1 se presenta en lactantes con hipotonía severa, dificultad para alimentarse y problemas respiratorios." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "35) ¿Cuál es el gen implicado en la acondroplasia?", options: ["FGFR3", "FBN1", "COL1A1", "NF1"], correct: 0, exp: "Acondroplasia suele deberse a mutaciones activadoras en FGFR3, afectando crecimiento del cartílago." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "36) ¿Qué describe mejor el mosaicismo germinal?", options: ["Mosaicismo que no se hereda", "Mosaicismo en células germinales que puede heredarse", "Mosaicismo sólo en la piel", "No existe"], correct: 1, exp: "El mosaicismo germinal afecta gametos; puede transmitir mutaciones a la descendencia aunque progenitor clínicamente sano." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "37) ¿Qué síndrome es causado por deleción en 1p36?", options: ["Smith-Magenis", "1p36 deletion syndrome", "Cri-du-chat", "Klinefelter"], correct: 1, exp: "La deleción 1p36 produce un síndrome con retraso del desarrollo, rasgos faciales y cardiopatías." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "38) ¿Cuál es el cambio molecular clásico en la anemia falciforme?", options: ["ΔF508 en CFTR", "Glu<span class="s1">→</span>Val en β-globina", "Deleción en exon 7 SMN1", "Mutación en FGFR3"], correct: 1, exp: "La sustitución Glu<span class="s1">→</span>Val en la β-globina genera hemoglobina S, responsable de la drepanocitosis." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "39) ¿Qué significa 'euploidía'?", options: ["Número anormal de cromosomas no múltiplo de 23", "Número exacto que es múltiplo del haploide (ej. 46, 69)", "Solo 23 cromosomas", "Ausencia de cromosomas"], correct: 1, exp: "Euploidía indica números cromosómicos completos: diploide (46), triploide (69), etc.; aneuploidía es pérdida/ganancia." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "40) ¿Qué prueba neonatal mide tripsinógeno inmunorreactivo para tamiz de FQ?", options: ["Electroforesis de Hb", "Tripsinógeno I.R.", "PCR sensible a metilación", "aCGH"], correct: 1, exp: "El tamiz neonatal mide tripsinógeno inmunorreactivo (IRT) para detectar posibles casos de fibrosis quística." },</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "41) ¿Cuál es la causa molecular más común de ataxia de Friedreich?", options: ["Expansión GAA en FXN", "Expansión CGG en FMR1", "Mutación puntual en MECP2", "Deleción 5p"], correct: 0, exp: "Ataxia de Friedreich suele deberse a expansión GAA en el gen FXN que reduce la expresión de frataxina." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "42) ¿Cuál síndrome tiene asociación con hiperglucemia neonatal y predisposición tumoral? (Beckwith-Wiedemann relacionado)", options: ["Beckwith-Wiedemann", "Prader-Willi", "Angelman", "Williams"], correct: 0, exp: "Beckwith-Wiedemann incluye macroglosia, onfalocele y mayor riesgo de ciertos tumores infantiles." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "43) ¿Qué es una translocación Robertsoniana?", options: ["Intercambio recíproco simétrico", "Fusión entre dos acrocéntricos", "Inversión pericéntrica", "Formación de anillo"], correct: 1, exp: "Translocación Robertsoniana ocurre entre cromosomas acrocéntricos (p. ej. 13;14) y puede afectar la fertilidad." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "44) ¿Cuál enfermedad presenta manchas café con leche y neurofibromas?", options: ["NF1", "NF2", "Marfan", "Ehlers-Danlos"], correct: 0, exp: "NF1 (neurofibromatosis tipo 1) se caracteriza por manchas café con leche, neurofibromas y signos cutáneos." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "45) ¿Qué gen está alterado en la esclerosis tuberosa (tuberous sclerosis)?", options: ["TSC1 o TSC2", "CFTR", "COL1A1", "SMN1"], correct: 0, exp: "TSC1 y TSC2 codifican proteínas que regulan la vía mTOR; sus mutaciones originan hamartomas en múltiples órganos." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "46) ¿Qué técnica es preferible para detectar deleciones puntuales en un locus específico (alta resolución)?", options: ["Cariotipo", "FISH locus específico", "Radiografía", "ECG"], correct: 1, exp: "FISH con sonda específica localiza pérdidas o ganancia en regiones puntuales con alta precisión." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "47) ¿Cuál es la característica neurológica típica del síndrome de Rett?", options: ["Movimientos estereotípicos de las manos", "Microftalmia", "Fotofobia", "Llanto tipo maullido"], correct: 0, exp: "Rett (MECP2) presenta regresión del desarrollo y movimientos repetitivos de las manos." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "48) ¿Qué define a una enfermedad multifactorial?", options: ["Causada por un solo gen", "Resultado de interacción genes + ambiente", "Siempre heredable mendelianamente", "Causada por expansión de tripletes"], correct: 1, exp: "Enfermedades multifactoriales resultan de la interacción entre múltiples genes y factores ambientales." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "49) ¿Cuál gen se asocia a la hipercolesterolemia familiar comúnmente?", options: ["LDLR", "HBB", "CFTR", "DMD"], correct: 0, exp: "Mutaciones en LDLR (receptor de LDL) son causa frecuente de hipercolesterolemia familiar." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "50) ¿Qué hallazgo es típico en la microdeleción 22q11 (velo-cardio-facial)?", options: ["Hipoplasia tímica y Tetralogía de Fallot", "Macroglosia y onfalocele", "Llanto tipo maullido", "Polidactilia"], correct: 0, exp: "22q11 puede incluir hipoplasia tímica (inmunodeficiencia) y cardiopatías como Tetralogía de Fallot." },</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "51) ¿Qué significa 'heteroplasmia' en herencia mitocondrial?", options: ["Todas mitocondrias idénticas", "Coexistencia de variantes mitocondriales en la misma célula", "Ausencia de mitocondrias", "Sólo ADN nuclear"], correct: 1, exp: "Heteroplasmia es la mezcla de moléculas mitocondriales normales y mutadas en una célula; determina gravedad clínica." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "52) ¿Cuál es la mutación más frecuente en CFTR asociada a fibrosis quística?", options: ["ΔF508", "Glu<span class="s1">→</span>Val", "Deleción exón 7", "Expansión CGG"], correct: 0, exp: "ΔF508 (deleción de tres nucleótidos) es la mutación más común en CFTR que causa FQ." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "53) ¿Qué diagnóstico molecular se suele emplear para hemofilia A?", options: ["Secuenciación de FVIII o medir actividad de factor VIII", "Secuenciación de CFTR", "MLPA de DMD", "Sudor Cloruros"], correct: 0, exp: "Hemofilia A se confirma por disminución de actividad del factor VIII y análisis molecular del gen F8." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "54) ¿Cuál es el patrón de herencia de la ataxia de Friedreich (generalmente)?", options: ["Autosomal dominante", "Autosomal recesiva", "Ligada a X", "Mitocondrial"], correct: 1, exp: "Ataxia de Friedreich típicamente es autosómica recesiva por expansión en FXN." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "55) ¿Qué síndrome presenta rasgos faciales 'casco de guerrero' y convulsiones (Wolf-Hirschhorn)?", options: ["Wolf-Hirschhorn", "Cri-du-chat", "Williams", "Prader-Willi"], correct: 0, exp: "Wolf-Hirschhorn (deleción 4p) tiene facies característica, retraso y convulsiones." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "56) ¿Qué descripción corresponde a una inversión pericéntrica?", options: ["Inversión que incluye centrómero", "Inversión fuera de centrómero", "Translocación Robertsoniana", "Deleción terminal"], correct: 0, exp: "Una inversión pericéntrica incluye al centrómero; altera el orden de los genes alrededor del centrómero." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "57) ¿Qué técnica es útil para cuantificar copias de genes (ej. SMN1 y SMN2)?", options: ["MLPA", "Radiografía", "Electroforesis", "HPLC"], correct: 0, exp: "MLPA permite detectar y cuantificar deleciones/duplicaciones de exones y número de copias de genes." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "58) ¿Cuál es un marcador clínico frecuente en osteogénesis imperfecta?", options: ["Escleróticas azules", "Macroorquidismo", "Pabellones auriculares grandes", "Cejas tupidas"], correct: 0, exp: "Escleróticas azules (color azulado de la esclera) son típicas en muchos tipos de OI por defecto en colágeno." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "59) ¿Qué explica mejor la 'heterogeneidad alélica'?", options: ["Un mismo gen produce diferentes enfermedades según la mutación", "Dos genes producen la misma enfermedad", "Expresión variable", "Pleiotropía"], correct: 0, exp: "Heterogeneidad alélica: distintas mutaciones en el mismo gen causan fenotipos variables." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "60) ¿Qué prueba confirma deleciones intersticiales pequeñas (ej. 7q11.23)?", options: ["aCGH o FISH locus específico", "Cariotipo simple", "Ecografía", "Prueba de sudor"], correct: 0, exp: "aCGH o FISH con sonda específica detectan microdeleciones como la de Williams (7q11.23)." },</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "61) ¿Cuál es la manifestación más característica de Prader-Willi?", options: ["Hipotonía neonatal y hiperfagia/obesidad", "Llanto tipo maullido", "Personalidad excesivamente sociable", "Onfalocele"], correct: 0, exp: "Prader-Willi suele presentar hipotonía neonatal, hipotrofia, luego hiperfagia y obesidad en infancia." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "62) ¿Qué síndrome da triada clínica: microftalmia, labio/paladar hendido y polidactilia?", options: ["Patau (trisomía 13)", "Edwards (trisomía 18)", "Down", "Turner"], correct: 0, exp: "Trisomía 13 (Patau) suele asociarse a malformaciones severas como polidactilia y clefting." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "63) ¿Cuál es el principal mecanismo epigenético que apaga la expresión génica?", options: ["Metilación del DNA", "Mutación puntual", "Duplicación de exones", "Recombinación homóloga"], correct: 0, exp: "La metilación del ADN, especialmente en promotores, es un mecanismo clave de silenciamiento génico." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "64) ¿Qué gen está relacionado más frecuentemente con síndrome de Marfan?", options: ["FBN1", "FGFR3", "COL1A1", "LDLR"], correct: 0, exp: "Mutaciones en FBN1 (fibrilina-1) son la causa clásica de Marfan con afectación cardiovascular." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "65) ¿Qué significa 'pleiotropía'?", options: ["Una mutación causa múltiples efectos en diferentes órganos", "Mutación en múltiples genes", "Herencia ligada a X", "Heterogeneidad de locus"], correct: 0, exp: "Pleiotropía: una sola mutación génica produce varios efectos fenotípicos en distintos órganos." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "66) ¿Cuál prueba se usa para detectar la premutación o expansión completa en FMR1?", options: ["TP-PCR y Southern blot", "HPLC", "MLPA", "ECG"], correct: 0, exp: "TP-PCR y Southern blot permiten detectar y diferenciar premutaciones y expansiones completas en FMR1." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "67) ¿Qué gen causa la enfermedad de Huntington (concepto de expansión de tripletes)?", options: ["HTT (con CAG)", "CFTR", "SMN1", "FBN1"], correct: 0, exp: "Huntington es causada por expansión de CAG en HTT; introduce poliglutamina que da neurodegeneración." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "68) ¿Qué hallazgo es sugerente de síndrome de Beckwith-Wiedemann?", options: ["Macroglosia y onfalocele", "Hipoglucemia neonatal y sobrecrecimiento", "Hipotonía y mala succión", "Microcefalia y cara feliz"], correct: 0, exp: "Beckwith-Wiedemann presenta macroglosia, onfalocele y sobrecrecimiento, con riesgo tumoral." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "69) ¿Qué enfermedad tiene signo de Gowers positivo?", options: ["Duchenne", "Beckwith-Wiedemann", "Down", "Turner"], correct: 0, exp: "Duchenne produce debilidad proximal; el signo de Gowers al levantarse es típico." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "70) ¿Qué técnica genética se recomienda para buscar deleciones en DMD (diagnóstico inicial)?", options: ["MLPA", "Sudor cloruros", "TP-PCR", "PCR sensible a metilación"], correct: 0, exp: "MLPA es la técnica de elección para detectar deleciones/duplicaciones en el gen DMD." },</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "71) ¿Qué es un anillo cromosómico?", options: ["Fusión de telómeros formando un anillo tras deleciones", "Translocación Robertsoniana", "Duplicación en espejo", "Una inversión pequeña"], correct: 0, exp: "Un anillo cromosómico se forma cuando ambos extremos cromosómicos pierden material y se unen en anillo." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "72) ¿Qué es la disomía uniparental?", options: ["Dos cromosomas idénticos de un solo progenitor", "Mosaicismo somático", "Triploidía", "Isocromosoma"], correct: 0, exp: "Disomía uniparental es heredar ambos cromosomas homólogos de un solo progenitor, con implicaciones en imprinting." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "73) ¿Cuál es la entidad asociada a mutaciones en LDLR?", options: ["Hipercolesterolemia familiar", "Fibrosis quística", "Atrofia muscular espinal", "Neurofibromatosis"], correct: 0, exp: "Mutaciones en LDLR reducen eliminación de LDL y causan hipercolesterolemia familiar." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "74) ¿Qué significado tiene 'mosaicismo somático'?", options: ["Error en mitosis temprana que produce líneas celulares distintas, no heredable", "Siempre heredable", "Sólo ocurre en gonadas", "Equivalente a quimerismo"], correct: 0, exp: "El mosaicismo somático ocurre tras errores mitóticos; suele no ser heredable salvo que afecte gónadas." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "75) ¿Cuál enfermedad X-linked se caracteriza por episodios hemorrágicos y medición de actividad del factor?", options: ["Hemofilia", "Duchenne", "Incontinentia pigmenti", "Rett"], correct: 0, exp: "Hemofilia A/B (ligada al cromosoma X) cursa con hemorragias y disminución de actividad de factores VIII o IX." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "76) ¿Qué describe mejor una translocación recíproca?", options: ["Intercambio de material entre dos cromosomas", "Fusión de acrocéntricos", "Inversión que incluye centrómero", "Formación de anillo"], correct: 0, exp: "Translocación recíproca es intercambio equilibrado de material entre dos cromosomas; puede ser equilibrada o desequilibrada en descendencia." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "77) ¿Qué síndrome tiene predisposición a tumores abdominales y macroglosia?", options: ["Beckwith-Wiedemann", "Prader-Willi", "Smith-Magenis", "Cri-du-chat"], correct: 0, exp: "Beckwith-Wiedemann incluye macroglosia y mayor riesgo de tumores como hepatoblastoma." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "78) ¿Qué condición clásica presenta hipercalcemia neonatal y rasgos faciales característicos (Williams)?", options: ["Williams", "Down", "Wolf-Hirschhorn", "Patau"], correct: 0, exp: "Williams (deleción 7q11.23) asocia rasgos faciales, hipercalcemia en lactancia y personalidad sociable." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "79) ¿Qué gen mutado causa la atrofia muscular espinal (SMN1) por deleción exón 7?", options: ["SMN1", "SMN2", "CFTR", "HBB"], correct: 0, exp: "La deleción del exón 7 en SMN1 es causa común de SMA; SMN2 modula gravedad." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "80) ¿Qué tipo de herencia es más probable si varios miembros de la misma generación están afectados pero los padres están sanos (portadores)?", options: ["Autosomal dominante", "Autosomal recesiva", "Ligada a X dominante", "Mitocondrial"], correct: 1, exp: "Cuando aparece en la misma generación con padres sanos frecuentemente es autosómica recesiva (ambos padres portadores)." },</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "81) ¿Cuál es el rasgo típico del síndrome de Wolf-Hirschhorn?", options: ["Facies en casco de guerrero y convulsiones", "Llanto tipo maullido", "Macroglosia", "Hipercolesterolemia"], correct: 0, exp: "Wolf-Hirschhorn (deleción 4p) tiene facies característica y convulsiones frecuentes." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "82) ¿Qué prueba confirma deleciones en 22q11.2?", options: ["aCGH o FISH locus específico", "HPLC", "Sudor cloruros", "Electroforesis"], correct: 0, exp: "aCGH o FISH con sondas específicas detectan la microdeleción 22q11.2." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "83) ¿Cuál es la descripción de 'isocromosoma' según el material revisado?", options: ["Cromosoma formado por dos brazos idénticos", "Anillo cromosómico", "Translocación recíproca", "Inversión paracéntrica"], correct: 0, exp: "Un isocromosoma tiene dos brazos iguales (p.p. pérdida de uno y duplicación del otro) por división anormal." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "84) ¿Qué síndrome presenta personalidad sociable y oído musical con deleción en 7q11.23?", options: ["Williams", "Smith-Magenis", "Prader-Willi", "Angelman"], correct: 0, exp: "Williams se asocia a rasgos sociales, habilidades verbales relativas y perfil cognitivo particular." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "85) ¿Qué mutación produce la forma más común de hemofilia A con actividad disminuida del factor VIII?", options: ["Mutación en FVIII", "Mutación en FIX", "Mutación en DMD", "Duplicación 21q"], correct: 0, exp: "Hemofilia A se debe a mutaciones en el gen F8 que afectan la cantidad o función del factor VIII." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "86) ¿Qué método diagnóstico se usa para detectar expansión de tripletes como en Friedreich?", options: ["TP-PCR (prueba específica para tripletes)", "Cariotipo", "aCGH", "HPLC"], correct: 0, exp: "TP-PCR está diseñada para detectar repeticiones de tripletes y diferenciarlas por tamaño." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "87) ¿Qué define una enfermedad 'mendeliana'?", options: ["Causada por errores ambientales", "Causada por variación en un solo gen siguiendo patrones mendelianos", "Causada por interacciones multigénicas", "Siempre ligada a X"], correct: 1, exp: "Enfermedad mendeliana se debe a mutación en un solo gen y sigue patrones de herencia mendelianos." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "88) ¿Qué síndrome (mencionado) se caracteriza por autolesiones, TDAH y sueño alterado?", options: ["Smith-Magenis", "Williams", "Prader-Willi", "Angelman"], correct: 0, exp: "Smith-Magenis incluye trastornos del sueño, autolesiones y rasgos conductuales distintivos." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "89) ¿Cuál técnica es útil para el tamiz preconcepcional de portadores de enfermedades recesivas?", options: ["Secuenciación de paneles de genes", "Radiografía", "ECG", "audiometría"], correct: 0, exp: "Paneles genéticos por secuenciación permiten identificar portadores de múltiples enfermedades recesivas antes de la concepción." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "90) ¿Qué describe mejor 'heterocigoto compuesto'?", options: ["Dos mutaciones distintas en el mismo locus una en cada alelo", "Dos alelos idénticos", "Dos genes diferentes causan la misma enfermedad", "Mutación en X y Y"], correct: 0, exp: "Heterocigoto compuesto tiene dos mutaciones diferentes en el mismo gen (cada alelo distinto), común en recesivas." },</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "91) ¿Qué hallazgo es típico en el síndrome de Angelman?", options: ["Aspecto feliz y falta de UBE3A materno", "Hipotonía neonatal con hiperfagia", "Macroglosia y tumores abdominales", "Llanto tipo maullido"], correct: 0, exp: "Angelman se caracteriza por risa frecuente, retraso severo y pérdida de expresión de UBE3A materno." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "92) ¿Qué término describe la ausencia completa de variación en las mitocondrias (todas idénticas)?", options: ["Heteroplasmia", "Homoplasmia", "Mosaicismo", "Euploidía"], correct: 1, exp: "Homoplasmia indica que todas las moléculas mitocondriales tienen la misma secuencia (todas normales o todas mutadas)." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "93) ¿Cuál es la prueba preferida para detectar deleciones grandes visibles en metafases?", options: ["Cariotipo de bandas G", "aCGH", "HPLC", "TP-PCR"], correct: 0, exp: "El cariotipo con bandas G permite visualizar aneuploidías y grandes reordenamientos cromosómicos en metafase." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "94) ¿Qué síndrome tiene hipoplasia tímica e inmunodeficiencia por deleción 22q11?", options: ["22q11 (velo-cardio-facial)", "Williams", "Cri-du-chat", "Beckwith-Wiedemann"], correct: 0, exp: "La deleción 22q11 puede afectar al desarrollo tímico con consecuencias inmunológicas." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "95) ¿Qué significa 'quimera' en genética citada en el texto?", options: ["Dos líneas celulares provenientes de distinto cigoto", "Mosaicismo del mismo cigoto", "Triploidía", "Isocromosoma"], correct: 0, exp: "Una quimera resulta de la fusión de dos cigotos distintos, generando individuos con linajes celulares diferentes." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "96) ¿Qué enfermedad presenta microcefalia y retraso psicomotor y puede estar asociada a mutación en UBE3A si es materna?", options: ["Angelman", "Prader-Willi", "Williams", "Smith-Magenis"], correct: 0, exp: "Angelman por pérdida de UBE3A materno produce microcefalia, ataxia y fenotipo 'feliz'." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "97) ¿Cuál es la principal utilidad del FISH locus específico?", options: ["Detectar presencia/ausencia de una región puntual", "Medir colesterol", "Diagnosticar FQ por sudor", "Evaluar glucosa"], correct: 0, exp: "FISH locus específico detecta pérdidas, ganancias o reordenamientos en regiones puntuales del genoma." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "98) ¿Qué síndrome suele mostrar arco corneal y xantomas por acumulación lipídica? (referido a hipercolesterolemia familiar)", options: ["Hipercolesterolemia familiar", "Marfan", "Turner", "Duchenne"], correct: 0, exp: "La hipercolesterolemia familiar lleva acumulación de lípidos y xantomas/tendinosos y arco corneal." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "99) ¿Qué término describe la pérdida de un fragmento terminal de cromosoma?", options: ["Deleción terminal", "Duplicación intersticial", "Translocación recíproca", "Isocromosoma"], correct: 0, exp: "Deleción terminal es pérdida del extremo cromosómico; puede causar síndromes por haploinsuficiencia." },</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{ q: "100) ¿Qué metodología es de primera elección para el tamiz neonatal de hiperplasia suprarrenal congénita (21-hidroxilasa)?", options: ["Medición de 17-OH-progesterona a las 48 horas", "Sudor cloruros", "aCGH", "Prueba de metilación"], correct: 0, exp: "El tamiz neonatal mide 17-OH-progesterona para detectar hiperplasia suprarrenal por deficiencia de 21-hidroxilasa." }</p>
+<p class="p1">];</p>
+<p class="p2"><br></p>
+<p class="p1">let index = 0;</p>
+<p class="p1">let correct = 0;</p>
+<p class="p1">let incorrect = 0;</p>
+<p class="p2"><br></p>
+<p class="p1">const qIndexEl = document.getElementById('qIndex');</p>
+<p class="p1">const preguntaEl = document.getElementById('pregunta');</p>
+<p class="p1">const opcionesEl = document.getElementById('opciones');</p>
+<p class="p1">const feedbackEl = document.getElementById('feedback');</p>
+<p class="p1">const explicacionEl = document.getElementById('explicacion');</p>
+<p class="p1">const nextBtn = document.getElementById('nextBtn');</p>
+<p class="p1">const correctCountEl = document.getElementById('correctCount');</p>
+<p class="p1">const incorrectCountEl = document.getElementById('incorrectCount');</p>
+<p class="p2"><br></p>
+<p class="p1">function renderQuestion() {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>const p = preguntas[index];</p>
+<p class="p1"><span class="Apple-converted-space">  </span>qIndexEl.textContent = index + 1;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>preguntaEl.textContent = p.q;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>opcionesEl.innerHTML = '';</p>
+<p class="p1"><span class="Apple-converted-space">  </span>feedbackEl.textContent = '';</p>
+<p class="p1"><span class="Apple-converted-space">  </span>feedbackEl.className = 'feedback';</p>
+<p class="p1"><span class="Apple-converted-space">  </span>explicacionEl.textContent = '';</p>
+<p class="p1"><span class="Apple-converted-space">  </span>nextBtn.disabled = true;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>p.options.forEach((opt, i) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const btn = document.createElement('button');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>btn.innerHTML = '&lt;strong&gt;' + String.fromCharCode(65 + i) + '.&lt;/strong&gt; ' + opt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>btn.onclick = () =&gt; handleAnswer(i, btn);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>opcionesEl.appendChild(btn);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>});</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">function handleAnswer(choice, btn) {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>const p = preguntas[index];</p>
+<p class="p1"><span class="Apple-converted-space">  </span>// disable all buttons</p>
+<p class="p1"><span class="Apple-converted-space">  </span>const buttons = opcionesEl.querySelectorAll('button');</p>
+<p class="p1"><span class="Apple-converted-space">  </span>buttons.forEach(b =&gt; b.disabled = true);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>if (choice === p.correct) {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>feedbackEl.textContent = '¡Correcto!';</p>
+<p class="p1"><span class="Apple-converted-space">    </span>feedbackEl.className = 'feedback correct';</p>
+<p class="p1"><span class="Apple-converted-space">    </span>correct++;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>correctCountEl.textContent = correct;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>explicacionEl.textContent = p.exp;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>feedbackEl.textContent = 'Incorrecto. Respuesta correcta: ' + String.fromCharCode(65 + p.correct) + '.';</p>
+<p class="p1"><span class="Apple-converted-space">    </span>feedbackEl.className = 'feedback incorrect';</p>
+<p class="p1"><span class="Apple-converted-space">    </span>incorrect++;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>incorrectCountEl.textContent = incorrect;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>explicacionEl.textContent = p.exp;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>nextBtn.disabled = false;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">nextBtn.addEventListener('click', () =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>index++;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>if (index &gt;= preguntas.length) {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>// examen terminado</p>
+<p class="p1"><span class="Apple-converted-space">    </span>preguntaEl.innerHTML = 'Examen finalizado. Resultado: ' + correct + ' correctas, ' + incorrect + ' incorrectas.';</p>
+<p class="p1"><span class="Apple-converted-space">    </span>opcionesEl.innerHTML = '';</p>
+<p class="p1"><span class="Apple-converted-space">    </span>feedbackEl.textContent = '';</p>
+<p class="p1"><span class="Apple-converted-space">    </span>explicacionEl.textContent = '';</p>
+<p class="p1"><span class="Apple-converted-space">    </span>nextBtn.disabled = true;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>qIndexEl.textContent = preguntas.length;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>return;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>renderQuestion();</p>
+<p class="p1">});</p>
+<p class="p2"><br></p>
+<p class="p1">// render first</p>
+<p class="p1">renderQuestion();</p>
+<p class="p1">&lt;/script&gt;</p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
